@@ -1,0 +1,26 @@
+{
+    "name": "Code Conpendium",
+    "short_name": "Conpendium",
+    "description": "A fast. offline-ready starter knowledge hub for web technologies.",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "any",
+    "background": "linear-gradient(to right, #0F2027, #203A43, #2C5364)",
+    "theme_color": "#2C5364",
+    "icons": [
+        {
+            "src": "./assets/favicon-192.svg",
+            "sizes": "192x192",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "./assets/favicon-512.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any"
+
+        }
+    ]
+}

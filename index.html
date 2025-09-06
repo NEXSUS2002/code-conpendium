@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2C5364">
+    <!-- Browser icon link -->
+    <link
+      rel="shortcut icon"
+      href="./assets/favicon-512.svg"
+      type="image/x-icon"
+    />
+    <!-- Apple touch icon -->
+    <link rel="apple-touch-icon" href="./assets/favicon-512.svg" />
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <!-- FONT AWESOME ICONS LINK -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <title>Code Compendium</title>
+  </head>
+  <body>
+    <div class="language-grid">
+      <div class="language-card" data-language="html">
+        <img src="./assets/html-icon.svg" alt="" class="language-img" />
+        <h2>HTML</h2>
+      </div>
+      <div class="language-card" data-language="css">
+        <img src="./assets/css-icon.svg" alt="" class="language-img" />
+        <h2>CSS</h2>
+      </div>
+      <div class="language-card" data-language="js">
+        <img src="./assets/js-icon.svg" alt="" class="language-img" />
+        <h2>JavaScript</h2>
+      </div>
+      <div class="language-card" data-language="node">
+        <img src="./assets/node-icon.svg" alt="" class="language-img" />
+        <h2>Node.js</h2>
+      </div>
+      <div class="language-card" data-language="php">
+        <img src="./assets/php-icon.svg" alt="" class="language-img" />
+        <h2>PHP</h2>
+      </div>
+      <div class="language-card" data-language="python">
+        <img src="./assets/python-icon.svg" alt="" class="language-img" />
+        <h2>Python</h2>
+      </div>
+      <div class="language-card" data-language="react">
+        <img src="./assets/react-icon.svg" alt="" class="language-img" />
+        <h2>React</h2>
+      </div>
+      <div class="language-card" data-language="tailwind">
+        <img src="./assets/tailwind-icon.svg" alt="" class="language-img" />
+        <h2>Tailwind CSS</h2>
+      </div>
+      <div class="language-card" data-language="sass">
+        <img src="./assets/sass-icon.svg" alt="" class="language-img" />
+        <h2>SASS</h2>
+      </div>
+      <div class="language-card" data-language="express">
+        <img src="./assets/express-icon.svg" alt="" class="language-img" />
+        <h2>Express.js</h2>
+      </div>
+      <div class="language-card" data-language="laravel">
+        <img src="./assets/laravel-icon.svg" alt="" class="language-img" />
+        <h2>Laravel</h2>
+      </div>
+      <div class="language-card" data-language="django">
+        <img src="./assets/django-icon.svg" alt="" class="language-img" />
+        <h2>Django</h2>
+      </div>
+    </div>
+
+    <!-- Modal Template -->
+    <div class="modal hidden" id="modal">
+      <div class="modal-head-flex">
+        <img src="" alt="" class="modal-lang-img" id="modal-img" />
+        <h2 id="modal-title" ></h2>
+        <i class="fa-solid fa-xmark close-modal" id="close-btn"></i>
+      </div>
+
+      <div class="modal-paragraph" id="modal-content"></div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay hidden" id="overlay"></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

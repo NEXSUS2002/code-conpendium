@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --body-gradient-bg: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  --neutral-white: #ffffff;
+
+  --h2-font-size: clamp(2.4rem, 1.4rem + 2vw, 3.2rem);
+  --p-font-size: clamp(1.6rem, 1.2rem + 0.5vw, 2rem);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--neutral-white);
+  background: var(--body-gradient-bg);
+  line-height: 1.5;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* Grid Layout */
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Card Styling */
+.language-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.language-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.2);
+}
+.language-img {
+    width: 6rem;
+    margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: var(--h2-font-size);
+  font-weight: 700;
+}
+
+/* Modal Styling */
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -60%);
+    background: #1e2a38;
+    padding: 2rem;
+    border-radius: 1rem;
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;   /* Prevent overflow */
+    overflow-y: auto;   /* Enable scrolling */
+    z-index: 100;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease, transform o.4s ease;
+}
+.modal.show {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50%, -50%);
+}
+/* Optional: Smooth scroll inside modal */
+.modal::-webkit-scrollbar {
+  width: 6px;
+}
+.modal::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+.modal-head-flex {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.modal-lang-img {
+    width: 6rem;
+}
+.close-modal {
+    font-size: 2.4rem;
+    cursor: pointer;
+}
+.modal-paragraph p {
+    margin-top: 1rem;
+    font-size: var(--p-font-size);
+    line-height: 2.1;
+}
+
+/* Overlay */
+.overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(4px);
+    z-index: 50;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+.overlay.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+

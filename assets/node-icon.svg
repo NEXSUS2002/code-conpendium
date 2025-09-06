@@ -1,0 +1,31 @@
+<svg width="195" height="195" viewBox="0 0 195 195" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_16_308)">
+<path d="M102.006 1.25689C100.607 0.455137 99.0222 0.0333252 97.4094 0.0333252C95.7966 0.0333252 94.2118 0.455137 92.8124 1.25689L16.9148 45.3376C14.0279 46.9707 12.4054 50.0526 12.4054 53.3204V141.661C12.4054 144.926 14.2076 148.01 16.9117 149.644L92.8094 193.723C94.209 194.525 95.794 194.947 97.4071 194.947C99.0202 194.947 100.605 194.525 102.005 193.723L177.903 149.643C180.788 148.01 182.409 144.926 182.409 141.66V53.3204C182.409 50.0541 180.607 46.9722 177.903 45.3376L102.006 1.25689Z" fill="url(#paint0_linear_16_308)"/>
+<path d="M178.085 45.3374L101.828 1.25679C101.079 0.876206 100.294 0.572506 99.4835 0.350342L14.0309 147.466C14.7377 148.335 15.5922 149.072 16.5552 149.644L92.8139 193.723C94.9772 194.992 97.5 195.356 99.8446 194.63L180.069 46.9706C179.542 46.2808 178.863 45.722 178.085 45.3374Z" fill="url(#paint1_linear_16_308)"/>
+<path d="M178.087 149.64C180.25 148.371 181.873 146.194 182.593 143.836L99.124 0.164681C96.9607 -0.197897 94.6161 -0.0166077 92.6342 1.25394L16.9163 45.1533L98.5817 194.991C99.6633 194.808 100.928 194.446 102.009 193.902L178.087 149.64Z" fill="url(#paint2_linear_16_308)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_16_308" x1="128.317" y1="34.0832" x2="59.0032" y2="174.606" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3F873F"/>
+<stop offset="0.33" stop-color="#3F8B3D"/>
+<stop offset="0.637" stop-color="#3E9638"/>
+<stop offset="0.934" stop-color="#3DA92E"/>
+<stop offset="1" stop-color="#3DAE2B"/>
+</linearGradient>
+<linearGradient id="paint1_linear_16_308" x1="85.8771" y1="107.807" x2="279.271" y2="-34.204" gradientUnits="userSpaceOnUse">
+<stop offset="0.138" stop-color="#3F873F"/>
+<stop offset="0.402" stop-color="#52A044"/>
+<stop offset="0.713" stop-color="#64B749"/>
+<stop offset="0.908" stop-color="#6ABF4B"/>
+</linearGradient>
+<linearGradient id="paint2_linear_16_308" x1="9.62766" y1="97.4612" x2="185.25" y2="97.4612" gradientUnits="userSpaceOnUse">
+<stop offset="0.092" stop-color="#6ABF4B"/>
+<stop offset="0.287" stop-color="#64B749"/>
+<stop offset="0.598" stop-color="#52A044"/>
+<stop offset="0.862" stop-color="#3F873F"/>
+</linearGradient>
+<clipPath id="clip0_16_308">
+<rect width="195" height="195" fill="white"/>
+</clipPath>
+</defs>
+</svg>
